@@ -66,7 +66,8 @@ internal sealed class MainForm : Form
     {
         _startHidden = startHidden;
         Text = $"{AppInfo.Name} {AppInfo.Version}";
-        Icon = _idleIcon;
+        // Window and taskbar show the application icon; the tray icon shows the connection state.
+        Icon = Icon.ExtractAssociatedIcon(Application.ExecutablePath) ?? _idleIcon;
         FormBorderStyle = FormBorderStyle.FixedSingle;
         MaximizeBox = false;
         StartPosition = FormStartPosition.CenterScreen;
@@ -452,7 +453,6 @@ internal sealed class MainForm : Form
             _ => _idleIcon,
         };
         _tray.Icon = icon;
-        Icon = icon;
         string trayText = $"{AppInfo.Name}: {status.Split('\n')[0]}";
         _tray.Text = trayText.Length > 63 ? trayText[..63] : trayText;
     }

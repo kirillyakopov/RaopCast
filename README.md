@@ -1,10 +1,10 @@
-# RaopCast
+# <img src="docs/icon.png" width="36" height="36" alt="" /> RaopCast
 
 Stream **all Windows system audio** to AirPlay (RAOP / AirPlay 1) speakers such as **HomePod mini**,
 with a playback delay you choose: down to about 0.1 s instead of the usual 1–2 s.
+Works with HomePod software 27.
 
-<!-- TODO: add docs/screenshot.png and replace this comment with: ![RaopCast main window](docs/screenshot.png) -->
-*Screenshot coming soon.*
+<p align="center"><img src="docs/screenshot.png" alt="RaopCast main window" width="392" /></p>
 
 - Captures everything Windows plays (WASAPI loopback), no virtual driver needed if you have any playback device
 - Finds AirPlay speakers on your network automatically (HomePod, AirPort Express, AirPlay receivers of other brands)
@@ -12,7 +12,8 @@ with a playback delay you choose: down to about 0.1 s instead of the usual 1–2
 - Lives in the notification area, connects automatically at startup if you want, no administrator rights
 - Single `.exe`, no installation
 
-> **Status:** 0.1.0, first public release. Tested with HomePod mini; other receivers should work but are untested.
+> **Status:** first public release. Tested with HomePod mini on HomePod software 27.2.1 at 100 ms latency;
+> other receivers should work but are untested.
 
 ## Requirements
 

@@ -6,6 +6,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-11-29
+
+### Added
+- Application icon for `RaopCast.exe`, the window and the taskbar (the tray icon still shows the connection state).
+- Screenshot in the README.
+
 ## [0.1.0] - 2026-11-29
 
 First public release.

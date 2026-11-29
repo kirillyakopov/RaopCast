@@ -5,6 +5,7 @@
     <UseWindowsForms>true</UseWindowsForms>
     <RootNamespace>RaopCast.App</RootNamespace>
     <AssemblyName>RaopCast</AssemblyName>
+    <ApplicationIcon>Assets\RaopCast.ico</ApplicationIcon>
     <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
     <ApplicationVisualStyles>true</ApplicationVisualStyles>
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>

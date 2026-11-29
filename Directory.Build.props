@@ -1,7 +1,7 @@
 <Project>
   <!-- Shared build settings for all RaopCast projects. -->
   <PropertyGroup>
-    <Version>0.1.0</Version>
+    <Version>0.1.1</Version>
     <Product>RaopCast</Product>
     <Authors>RaopCast contributors</Authors>
     <Copyright>Copyright (c) 2026 RaopCast contributors</Copyright>
