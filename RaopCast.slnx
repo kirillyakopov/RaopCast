@@ -1,0 +1,7 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/RaopCast.App/RaopCast.App.csproj" />
+    <Project Path="src/RaopCast.Cli/RaopCast.Cli.csproj" />
+    <Project Path="src/RaopCast.Core/RaopCast.Core.csproj" />
+  </Folder>
+</Solution>

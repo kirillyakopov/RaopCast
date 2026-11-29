@@ -1,0 +1,16 @@
+<Project>
+  <!-- Shared build settings for all RaopCast projects. -->
+  <PropertyGroup>
+    <Version>0.1.0</Version>
+    <Product>RaopCast</Product>
+    <Authors>RaopCast contributors</Authors>
+    <Copyright>Copyright (c) 2026 RaopCast contributors</Copyright>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <LangVersion>latest</LangVersion>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+  </PropertyGroup>
+</Project>
