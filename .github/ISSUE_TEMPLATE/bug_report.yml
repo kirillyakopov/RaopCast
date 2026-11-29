@@ -1,0 +1,53 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting! Please do not paste personal data (IP addresses, device names, user names).
+        Logs are in `%APPDATA%\RaopCast\logs`; check them for such data before attaching.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: RaopCast version
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version
+      placeholder: "Windows 11 24H2"
+  - type: input
+    id: speaker
+    attributes:
+      label: Speaker model and software version
+      placeholder: "HomePod mini, software 26.1"
+    validations:
+      required: true
+  - type: dropdown
+    id: network
+    attributes:
+      label: How is the PC connected?
+      options:
+        - Wi-Fi
+        - Ethernet
+        - Other
+  - type: input
+    id: latency
+    attributes:
+      label: Latency setting (ms)
+  - type: textarea
+    id: log
+    attributes:
+      label: Log excerpt
+      description: The relevant part of the log file (personal data removed).
+      render: text

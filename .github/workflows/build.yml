@@ -1,0 +1,35 @@
+name: Build
+
+on:
+  push:
+    branches: ["**"]
+    tags-ignore: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 10.0.x
+
+      - name: Build
+        run: dotnet build RaopCast.slnx -c Release
+
+      - name: Publish single-file executables
+        shell: pwsh
+        run: ./build/publish.ps1 -OutputDirectory artifacts
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: raopcast-${{ github.sha }}
+          path: artifacts/*
+          if-no-files-found: error
+          retention-days: 14

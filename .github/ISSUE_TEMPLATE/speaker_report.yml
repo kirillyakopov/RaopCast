@@ -1,0 +1,38 @@
+name: Speaker compatibility report
+description: Tell us whether RaopCast works with your AirPlay speaker
+labels: [compatibility]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Run `raopcast-cli discover --raw` and paste the TXT records of your speaker below.
+        Please remove the device name, device ID and IP address first.
+  - type: input
+    id: model
+    attributes:
+      label: Speaker model and software version
+    validations:
+      required: true
+  - type: dropdown
+    id: result
+    attributes:
+      label: Does it work?
+      options:
+        - Works
+        - Works with problems
+        - Does not work
+    validations:
+      required: true
+  - type: input
+    id: latency
+    attributes:
+      label: Lowest latency without dropouts (ms)
+  - type: textarea
+    id: txt
+    attributes:
+      label: TXT records (from discover --raw)
+      render: text
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes
