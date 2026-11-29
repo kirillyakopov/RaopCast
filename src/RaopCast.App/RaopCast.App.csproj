@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>RaopCast.App</RootNamespace>
+    <AssemblyName>RaopCast</AssemblyName>
+    <ApplicationHighDpiMode>PerMonitorV2</ApplicationHighDpiMode>
+    <ApplicationVisualStyles>true</ApplicationVisualStyles>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <ApplicationUseCompatibleTextRendering>false</ApplicationUseCompatibleTextRendering>
+    <!-- System.Windows.Forms dark mode API is marked experimental. -->
+    <NoWarn>$(NoWarn);WFO5001</NoWarn>
+    <!-- WinForms resolves the keyboard layout's culture on WM_INPUTLANGCHANGE, which throws in
+         globalization-invariant mode for any non-English layout. Formatting is pinned to the
+         invariant culture in Program.cs instead. -->
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\RaopCast.Core\RaopCast.Core.csproj" />
+  </ItemGroup>
+
+</Project>
